@@ -3,7 +3,7 @@
 ## I've started this project for three reasons
 
 1. For Fun, I love developing "stuff".
-2. The functionality of this project is very useful. I find my self converting media files in a format that is compatible with my PS4, PS3 and Media Center daily. Its becoming a real pain.
+2. The functionality of this project is very useful. I find my self converting media files into a format that are compatible with my PS4, PS3 and Media Center daily. Its becoming a real pain.
 3. To learn new skills and experience a new way of programming, via git. 
 
 ## The End Product
